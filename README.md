@@ -1,2 +1,2 @@
-# mlops
+# MLOps
 Repository for MLOps project.
